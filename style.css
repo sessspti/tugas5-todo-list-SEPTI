@@ -1,0 +1,104 @@
+body {
+    background-color: rgb(237, 232, 255);
+}
+
+.judul1 {
+    text-align: center;
+    font-size: 90px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.judul {
+    text-align: center;
+    font-size: 60px;
+    font-style: italic;
+}
+
+#itemForm {
+    background-color: rgb(218, 207, 255);
+    padding: 70px;
+    border-radius: 40px;
+    border: 15px outset;
+    box-shadow: 0 0 20px black;
+    width: 50%;
+    margin: auto;
+}
+
+#itemInput {
+    width: 85%;
+    padding: 10px;
+    border: 3px solid;
+    border-color: rgb(159, 130, 255);
+    font-size: 25px;
+}
+
+button {
+    background-color: rgb(179, 156, 255);
+    color: white;
+    border-radius: 150px;
+    padding: 10px;
+    cursor: pointer;
+    width: 150px;
+    font-size: 25px;
+}
+
+button:hover {
+    background-color: rgb(218, 207, 255);
+}
+
+#errorMessage {
+    display: block;
+    color: red;
+    font-size: 20px;
+}
+
+#daftar {
+    list-style: none;
+    margin: 10px;
+    font-size: 25px;
+}
+
+/* selesai hapus */
+li {
+    background-color: white;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.hapus {
+    background-color: rgb(159, 130, 255);
+    border-radius: 150px;
+    padding: 5px 6px;
+    cursor: pointer;
+}
+
+.hapus:hover {
+    background-color: red;
+}
+
+li.selesai {
+    background-color: rgb(193, 247, 204);
+}
+
+.selesai {
+    background-color: rgb(159, 130, 255);
+    border-radius: 150px;
+    padding: 5px 6px;
+    cursor: pointer;
+}
+
+.selesai:hover {
+    background-color: greenyellow;
+}
+
+input.invalid {
+    background-color: #ffecec;
+}
+input.valid {
+    background-color: #eaffea;
+}
